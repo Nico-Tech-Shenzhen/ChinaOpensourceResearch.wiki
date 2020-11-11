@@ -7,8 +7,9 @@ Welcome to the ChinaOpensourceResearch wiki!
  * [开源社](https://kaiyuanshe.cn/) 深圳にある、Giteeを運営する企業。(中国オープンソースカンファレンス2020)を主催した企業。ファーウェイの影響下にある?
 
 * * [开源社 概要](https://github.com/takasumasakazu/ChinaOpensourceResearch/blob/main/Kaiyuensya/about.md) 
-
-** 組織図
+* * [委員会](https://kaiyuanshe.cn/profile/structure/)　委員会とコアメンバー
+* * [各組織](https://kaiyuanshe.cn/governance/) メディア班、ハッカソン運営班などの組織が一覧されていて、中国版のHackMDみたいなサービス石黒で、当年の目標が掲載されている。たとえばメディア版の計画は[これ](https://shimo.im/docs/qfR1cwJ3rLoRloIy)。
+* * []
 
 
 ## オープンソース関係のサービス
