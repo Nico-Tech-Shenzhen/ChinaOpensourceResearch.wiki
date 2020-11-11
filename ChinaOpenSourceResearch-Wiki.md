@@ -8,6 +8,8 @@ Welcome to the ChinaOpensourceResearch wiki!
 
 * * [开源社 概要](https://github.com/takasumasakazu/ChinaOpensourceResearch/blob/main/Kaiyuensya/about.md) 
 
+** 組織図
+
 
 ## オープンソース関係のサービス
 - [Gitee](https://gitee.com/) GitHubの中国クローン
