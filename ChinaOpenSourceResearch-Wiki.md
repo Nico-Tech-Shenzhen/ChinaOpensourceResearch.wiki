@@ -9,7 +9,9 @@ Welcome to the ChinaOpensourceResearch wiki!
 * * [开源社 概要](https://github.com/takasumasakazu/ChinaOpensourceResearch/blob/main/Kaiyuensya/about.md) 
 * * [委員会](https://kaiyuanshe.cn/profile/structure/)　委員会とコアメンバー
 * * [各組織](https://kaiyuanshe.cn/governance/) メディア班、ハッカソン運営班などの組織が一覧されていて、中国版のHackMDみたいなサービス石黒で、当年の目標が掲載されている。たとえばメディア版の計画は[これ](https://shimo.im/docs/qfR1cwJ3rLoRloIy)。
-* * []
+* * [开源社章程](https://kaiyuanshe.cn/profile/charter/) 運営ルール、委員会の仕組みなど
+* * [会議内容](https://kaiyuanshe.cn/categories/Meeting/)ブログ形式で委員会の内容が掲載されている
+
 
 
 ## オープンソース関係のサービス
