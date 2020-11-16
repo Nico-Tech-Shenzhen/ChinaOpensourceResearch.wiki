@@ -1,10 +1,26 @@
 Welcome to the ChinaOpensourceResearch wiki!
 
 ## オープンソースをサポートする組織、研究会
- *  [Open Atom Foundation](https://www.openatom.org/) 中国政府工信部の下(北京)にある、FSF的な、ライセンスの整備やオープンソースソフトウェアの指導を行う財団
+ [Open Atom Foundation](https://www.openatom.org/) 中国政府工信部の下(北京)にある、FSF的な、ライセンスの整備やオープンソースソフトウェアの指導を行う財団
+* * [サービス内容](https://www.openatom.org/#/projectList/foundationServices/0.1783325421549986) 財団の運営、OSSライセンス他の法律整備、OSSプロジェクトの審査やインキュベーション、ITサービスの４つが挙げられている。
+* * [活動内容](https://www.openatom.org/#/activeList/activeList/0.7720421468184715) 2020年11月現在3つしかなく、内容もブロックチェーンのワークショップ参加（9月4日）,ファーウェイの開発者大会に参加（9月10日）、深圳でのイベントに参加(10月15日）など、あまり活発に見えない
+* * [感謝一覧](https://www.openatom.org/#/gratitude) 招商銀行、中软国际(ICS&S)、ファーウェイ、360、清華大学とそれぞれの担当者が挙げられている　
+* * 2020年11月現在、インキュベーションプロジェクトとして以下の7つが挙げられている
+* * * XuperChain 百度のブロックチェーンプロジェクト
+* * * OpenHarmony ファーウェイのHarmonyをオープン化したもの？組み込み部分だけ？
+* * * PIKA 360のプロジェクト。OSSのキーバリューストアRadisを大メモリに対応したもの。
+* * * TKEStack（待更名）テンセントのコンテナ技術
+* * * UBML （Unified Business Modeling Language）  浪潮(Inspur)の推進するなにかのモデリング言語
+* * * TencentOS Tiny（待更名）　テンセントの組み込みOS
+* * * AliOS Things アリババの組み込みOS
+
+会員登録してみたが、特に会員向けサービスなどもなく、動作しないログインボタンなども多く、まだサイトを作っただけっぽさが伺える
+
 * *  [China's first open source foundation is here!](https://www.codetd.com/en/article/11658320) 財団設立について触れた英語記事
 
- * [开源社](https://kaiyuanshe.cn/) 深圳にある、Giteeを運営する企業。(中国オープンソースカンファレンス2020)を主催した企業。ファーウェイの影響下にある?
+
+
+ [开源社](https://kaiyuanshe.cn/) 深圳にある、Giteeを運営する企業。(中国オープンソースカンファレンス2020)を主催した企業。ファーウェイの影響下にある?
 
 * * [开源社 概要](https://github.com/takasumasakazu/ChinaOpensourceResearch/blob/main/Kaiyuensya/about.md) 
 * * [委員会](https://kaiyuanshe.cn/profile/structure/)　委員会とコアメンバー
