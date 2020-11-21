@@ -38,5 +38,5 @@ Welcome to the ChinaOpensourceResearch wiki!
 
 ## レポート、ドキュメント、白書
 - [中国オープンソースエコシステム白書2020](https://github.com/takasumasakazu/ChinaOpensourceResearch/blob/main/OSSEcosystem_WhitePaper2020.md)
-- [中国オープンソース年度報告2019](https://kaiyuanshe.cn/project/china-open-source-report/)
+- [中国オープンソース年度報告2019](https://github.com/takasumasakazu/ChinaOpensourceResearch/blob/main/Whitepaper/2019_Kaiyuensha_WP.md)
 
