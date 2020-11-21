@@ -1,7 +1,15 @@
 Welcome to the ChinaOpensourceResearch wiki!
 
 ## オープンソースをサポートする組織、研究会
- [Open Atom Foundation](https://www.openatom.org/) 中国政府工信部の下(北京)にある、FSF的な、ライセンスの整備やオープンソースソフトウェアの指導を行う財団
+ [开源社](https://kaiyuanshe.cn/) 深圳にある、Giteeを運営する非営利団体。(中国オープンソースカンファレンス2020)を主催。オープンソースソフトウェアとエンジニアコミュニティについての白書発行を2015年から続けているなど、中国オープンソースについて最初に見るならここ。
+
+* * [开源社 概要](https://github.com/takasumasakazu/ChinaOpensourceResearch/blob/main/Kaiyuensya/about.md) 
+* * [委員会](https://kaiyuanshe.cn/profile/structure/)　委員会とコアメンバー
+* * [各組織](https://kaiyuanshe.cn/governance/) メディア班、ハッカソン運営班などの組織が一覧されていて、中国版のHackMDみたいなサービス石黒で、当年の目標が掲載されている。たとえばメディア版の計画は[これ](https://shimo.im/docs/qfR1cwJ3rLoRloIy)。
+* * [开源社章程](https://kaiyuanshe.cn/profile/charter/) 運営ルール、委員会の仕組みなど
+* * [会議内容](https://kaiyuanshe.cn/categories/Meeting/)ブログ形式で委員会の内容が掲載されている
+
+ [Open Atom Foundation](https://www.openatom.org/) 中国政府工信部の下(北京)にある、FSF的な、ライセンスの整備やオープンソースソフトウェアの指導を行う財団。政府系だから注目が集まりそうだけど、サイトを実際に見たらさほど活発ではなく、「政府が支援組織を作ったこと」そのものには意味があるけど、中身はそうでもなさそう。
 * * [サービス内容](https://www.openatom.org/#/projectList/foundationServices/0.1783325421549986) 財団の運営、OSSライセンス他の法律整備、OSSプロジェクトの審査やインキュベーション、ITサービスの４つが挙げられている。
 * * [活動内容](https://www.openatom.org/#/activeList/activeList/0.7720421468184715) 2020年11月現在3つしかなく、内容もブロックチェーンのワークショップ参加（9月4日）,ファーウェイの開発者大会に参加（9月10日）、深圳でのイベントに参加(10月15日）など、あまり活発に見えない
 * * [感謝一覧](https://www.openatom.org/#/gratitude) 招商銀行、中软国际(ICS&S)、ファーウェイ、360、清華大学とそれぞれの担当者が挙げられている　
@@ -20,13 +28,6 @@ Welcome to the ChinaOpensourceResearch wiki!
 
 
 
- [开源社](https://kaiyuanshe.cn/) 深圳にある、Giteeを運営する企業。(中国オープンソースカンファレンス2020)を主催した企業。ファーウェイの影響下にある?
-
-* * [开源社 概要](https://github.com/takasumasakazu/ChinaOpensourceResearch/blob/main/Kaiyuensya/about.md) 
-* * [委員会](https://kaiyuanshe.cn/profile/structure/)　委員会とコアメンバー
-* * [各組織](https://kaiyuanshe.cn/governance/) メディア班、ハッカソン運営班などの組織が一覧されていて、中国版のHackMDみたいなサービス石黒で、当年の目標が掲載されている。たとえばメディア版の計画は[これ](https://shimo.im/docs/qfR1cwJ3rLoRloIy)。
-* * [开源社章程](https://kaiyuanshe.cn/profile/charter/) 運営ルール、委員会の仕組みなど
-* * [会議内容](https://kaiyuanshe.cn/categories/Meeting/)ブログ形式で委員会の内容が掲載されている
 
 
 
